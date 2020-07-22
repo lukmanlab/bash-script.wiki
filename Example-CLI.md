@@ -67,3 +67,11 @@ getname(){
 echo $(getname)
 echo "My name is $(getname)"
 ```
+
+## Brace Expansion
+Example:
+```
+# create multiple files
+touch {file1,file2}.txt
+touch file{1..20}.txt
+```
