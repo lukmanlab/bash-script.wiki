@@ -57,3 +57,13 @@ if [[ ! -d dir2 ]]; then mkdir dir2; fi
 ```
 Ref: [Bash-Beginners-Guid](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html)
 
+## function
+Example:
+```
+getname(){
+  echo "lukman"
+}
+
+echo $(getname)
+echo "My name is $(getname)"
+```
