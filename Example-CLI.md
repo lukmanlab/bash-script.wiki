@@ -75,3 +75,7 @@ Example:
 touch {file1,file2}.txt
 touch file{1..20}.txt
 ```
+
+## Grep
+Ref:
+- https://www.softwaretestinghelp.com/grep-command-in-unix/
